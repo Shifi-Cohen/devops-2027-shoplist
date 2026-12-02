@@ -10,7 +10,7 @@ backend:
     limits:   { cpu: 500m, memory: 256Mi }
 
 stats:
-  replicas: 1
+  replicas: 2
   image:
     repository: shoplist-stats
     tag: local
